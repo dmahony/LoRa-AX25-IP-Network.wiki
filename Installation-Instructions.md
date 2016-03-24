@@ -1,6 +1,6 @@
 How To Install LoRa-chat-device
 
-create script (taken from http://www.qbjnet.com/packet.html and edited):
+**create script (taken from http://www.qbjnet.com/packet.html and edited):**
     sudo nano kiss.sh
 
 
@@ -28,21 +28,21 @@ create script (taken from http://www.qbjnet.com/packet.html and edited):
     #end of script
 
 
-make kiss.sh executable:
+**make kiss.sh executable:**
     sudo chmod a+x kiss.sh
 
-Install Prosody XMPP server
+**Install Prosody XMPP server**
     sudo apt-get install prosody<br>
 edit prosody config:<br>
     sudo nano /etc/prosody/prosody.cfg.lua<br>
 change virtualhost to your local IP address or hostname
 
-Add Prosody users, 1 for you and 1 for the ax25 bridge:<br>
+**Add Prosody users, 1 for you and 1 for the ax25 bridge:<br>**
     sudo prosodyctl adduser xmppuser@xmpphost<br>
     sudo prosodyctl adduser user@xmpphost<br>
 
 
-Edit ax25d.conf<br>
+**Edit ax25d.conf<br>**
     sudo nano /etc/ax25/ax25d.conf
 
     [PIZERO-1 VIA ax0]
@@ -50,22 +50,23 @@ Edit ax25d.conf<br>
     default  * * * * * *  - root  /usr/local/bin/ax25xmpp.py /usr/local/bin/ax25xmpp.py /etc/ax25/ax25xmpp.conf     user@xmpphost %d %S %R
     #replace PIZERO with your 6 letter callsign
     #replace user@xmpphost with the xmpp account you want to chat with 
-install python-xmpp<br>
+**install python-xmpp<br>**
     sudo apt-get install python-xmpp<br>
 
-install ax25xmpp:<br>
+**install ax25xmpp:<br>**
     git clone https://github.com/jgoerzen/ax25xmpp.git<br>
     cd ax25xmpp<br>
     sudo mv ax25xmpp.py /usr/local/bin/<br>
 
 
-create /etc/ax25/ax25xmpp.conf<br>
+**create /etc/ax25/ax25xmpp.conf<br>**
     sudo nano /etc/ax25/ax25xmpp.conf<br>
 <br>enter the xmpp account you want to use for your ax25xmpp bridge<br>
     JID=xmppuser@xmpphost
     PASSWORD=passwordforxmppaccount
 <br>
-Log in to the second XMPP account you created on your device, Im using Xabber for Android.
+**Log in to the second XMPP account you created on your device, Im using Xabber for Android.**
 <br>
-To chat with this computer you would type:<br>
-    sudo axcall ax0 PIZERO-1
+**To chat with this computer you would type:<br>**
+    sudo axcall ax0 PIZERO-1<br>
+from another LoRa-chat-device
