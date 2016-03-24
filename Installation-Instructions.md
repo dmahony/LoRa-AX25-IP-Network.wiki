@@ -50,6 +50,20 @@ change virtualhost to your local IP address or hostname
     `sudo prosodyctl adduser xmppuser@xmpphost`<br>
     `sudo prosodyctl adduser user@xmpphost`<br>
 
+**Edit /etc/ax25/axports<br>**
+
+`sudo nano /etc/ax25/ax25d.conf`
+
+`# /etc/ax25/axports`
+`#`
+`# The format of this file is:`
+`#`
+`# name callsign speed paclen window description`
+`#`
+`ax0     ABCDEF          9600    254     1       LoRa`
+`#Replace ABCDEF with your 6 letter callsign`
+
+
 
 **Edit ax25d.conf<br>**
     `sudo nano /etc/ax25/ax25d.conf`
