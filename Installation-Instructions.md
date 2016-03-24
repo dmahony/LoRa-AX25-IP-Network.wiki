@@ -1,14 +1,16 @@
 How To Install LoRa-chat-device
 
 # Installing to Arduino<br>
-    git clone https://github.com/flok99/arduino-kiss.git<br>
+    `git clone https://github.com/flok99/arduino-kiss.git<br>`
 or download the .zip from github and extract<br>
-(make sure you have the radiohead packet library installed!)<br>
-
+(make sure you have the radiohead packet library installed!)
+<br>
 
 # Installing to computer<br>
+Install the ax25 network suport:<br>
+    `sudo apt-get install libax25 ax25-apps ax25-tools<br>`
 **create script (taken from http://www.qbjnet.com/packet.html and edited):**<br>
-    sudo nano kiss.sh
+    `sudo nano kiss.sh`
 
 
     #!/bin/sh
@@ -36,21 +38,21 @@ or download the .zip from github and extract<br>
 
 
 **make kiss.sh executable:**<br>
-    sudo chmod a+x kiss.sh
+    `sudo chmod a+x kiss.sh`
 
 **Install Prosody XMPP server**<br>
-    sudo apt-get install prosody<br>
+    `sudo apt-get install prosody`<br>
 edit prosody config:<br>
-    sudo nano /etc/prosody/prosody.cfg.lua<br>
+    `sudo nano /etc/prosody/prosody.cfg.lua`<br>
 change virtualhost to your local IP address or hostname
 
 **Add Prosody users, 1 for you and 1 for the ax25 bridge:<br>**
-    sudo prosodyctl adduser xmppuser@xmpphost<br>
-    sudo prosodyctl adduser user@xmpphost<br>
+    `sudo prosodyctl adduser xmppuser@xmpphost`<br>
+    `sudo prosodyctl adduser user@xmpphost`<br>
 
 
 **Edit ax25d.conf<br>**
-    sudo nano /etc/ax25/ax25d.conf
+    `sudo nano /etc/ax25/ax25d.conf`
 
     [PIZERO-1 VIA ax0]
     NOCALL   * * * * * *  L
@@ -58,16 +60,16 @@ change virtualhost to your local IP address or hostname
     #replace PIZERO with your 6 letter callsign
     #replace user@xmpphost with the xmpp account you want to chat with 
 **install python-xmpp<br>**
-    sudo apt-get install python-xmpp<br>
+    `sudo apt-get install python-xmpp`<br>
 
 **install ax25xmpp:<br>**
-    git clone https://github.com/jgoerzen/ax25xmpp.git<br>
-    cd ax25xmpp<br>
-    sudo mv ax25xmpp.py /usr/local/bin/<br>
+    `git clone https://github.com/jgoerzen/ax25xmpp.git`<br>
+    `cd ax25xmpp`<br>
+    `sudo mv ax25xmpp.py /usr/local/bin/`<br>
 
 
 **create /etc/ax25/ax25xmpp.conf<br>**
-    sudo nano /etc/ax25/ax25xmpp.conf<br>
+    `sudo nano /etc/ax25/ax25xmpp.conf`<br>
 <br>enter the xmpp account you want to use for your ax25xmpp bridge<br>
     JID=xmppuser@xmpphost
     PASSWORD=passwordforxmppaccount
@@ -77,10 +79,10 @@ change virtualhost to your local IP address or hostname
 
 **To start it up type:<br>**
     cd ~<br>
-    sudo ./kiss.sh<br>
+    `sudo ./kiss.sh`<br>
 check for any errors, you will be told if the configuartion is wrong<br>
 **To chat with this computer you would type:<br>**
-    sudo axcall ax0 PIZERO-1<br>
+    `sudo axcall ax0 PIZERO-1`<br>
 from another LoRa-chat-device
 
 # Feel free to edit or contact me if you spot any mistakes!<br>
