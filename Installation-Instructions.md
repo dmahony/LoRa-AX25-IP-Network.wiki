@@ -67,6 +67,11 @@ change virtualhost to your local IP address or hostname
 <br>
 **Log in to the second XMPP account you created on your device, Im using Xabber for Android.**<br>
 <br>
+
+**To start it up type:<br>**
+    cd ~<br>
+    sudo ./kiss.sh<br>
+check for any errors, you will be told if the configuartion is wrong<br>
 **To chat with this computer you would type:<br>**
     sudo axcall ax0 PIZERO-1<br>
 from another LoRa-chat-device
