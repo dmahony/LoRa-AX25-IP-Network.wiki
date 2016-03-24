@@ -53,19 +53,19 @@ Edit ax25d.conf<br>
 install python-xmpp
     sudo apt-get install python-xmpp
 
-install ax25xmpp:
-    git clone https://github.com/jgoerzen/ax25xmpp.git
-    cd ax25xmpp
-    sudo mv ax25xmpp.py /usr/local/bin/
+install ax25xmpp:<br>
+    git clone https://github.com/jgoerzen/ax25xmpp.git<br>
+    cd ax25xmpp<br>
+    sudo mv ax25xmpp.py /usr/local/bin/<br>
 
 
-create /etc/ax25/ax25xmpp.conf
-    sudo nano /etc/ax25/ax25xmpp.conf
-
-JID=xmppuser@xmpphost
-PASSWORD=passwordforxmppaccount
-
+create /etc/ax25/ax25xmpp.conf<br>
+    sudo nano /etc/ax25/ax25xmpp.conf<br>
+<br>
+    JID=xmppuser@xmpphost
+    PASSWORD=passwordforxmppaccount
+<br>
 Log in to the second XMPP account you created on your device, Im using Xabber for Android.
-
-To chat with this computer you would type:
+<br>
+To chat with this computer you would type:<br>
     sudo axcall ax0 PIZERO-1
