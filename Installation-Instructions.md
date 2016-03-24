@@ -1,6 +1,6 @@
 How To Install LoRa-chat-device
 
-# Installing to Arduino<br>
+# Installing to Arduino
     `git clone https://github.com/flok99/arduino-kiss.git`
 or download the .zip from github and extract<br>
 (make sure you have the radiohead packet library installed!)
