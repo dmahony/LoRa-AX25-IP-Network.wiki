@@ -82,3 +82,6 @@ check for any errors, you will be told if the configuartion is wrong<br>
 **To chat with this computer you would type:<br>**
     sudo axcall ax0 PIZERO-1<br>
 from another LoRa-chat-device
+
+# Feel free to edit or contact me if you spot any mistakes!<br>
+danielwmahony@gmail.com
