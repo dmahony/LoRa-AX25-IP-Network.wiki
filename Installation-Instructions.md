@@ -42,13 +42,13 @@ Add Prosody users, 1 for you and 1 for the ax25 bridge:
     sudo prosodyctl adduser user@xmpphost
 
 
-Edit ax25d.conf
+Edit ax25d.conf<br>
     sudo nano /etc/ax25/ax25d.conf
 
-[PIZERO-1 VIA ax0]
-NOCALL   * * * * * *  L
-default  * * * * * *  - root  /usr/local/bin/ax25xmpp.py /usr/local/bin/ax25xmpp.py /etc/ax25/ax25xmpp.conf test@pi2b %d %S %R
-#replace PIZERO with your 6 letter callsign
+    [PIZERO-1 VIA ax0]
+    NOCALL   * * * * * *  L
+    default  * * * * * *  - root  /usr/local/bin/ax25xmpp.py /usr/local/bin/ax25xmpp.py /etc/ax25/ax25xmpp.conf     test@pi2b %d %S %R
+    #replace PIZERO with your 6 letter callsign
 
 install python-xmpp
     sudo apt-get install python-xmpp
