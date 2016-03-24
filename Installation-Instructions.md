@@ -78,7 +78,7 @@ change virtualhost to your local IP address or hostname
 <br>
 
 **To start it up type:<br>**
-    `cd ~`
+    `cd ~` <br>
     `sudo ./kiss.sh`<br>
 check for any errors, you will be told if the configuartion is wrong<br>
 **To chat with this computer you would type:<br>**
