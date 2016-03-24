@@ -28,10 +28,10 @@ How To Install LoRa-chat-device
     #end of script
 
 
-**make kiss.sh executable:**
+**make kiss.sh executable:**<br>
     sudo chmod a+x kiss.sh
 
-**Install Prosody XMPP server**
+**Install Prosody XMPP server**<br>
     sudo apt-get install prosody<br>
 edit prosody config:<br>
     sudo nano /etc/prosody/prosody.cfg.lua<br>
@@ -65,7 +65,7 @@ change virtualhost to your local IP address or hostname
     JID=xmppuser@xmpphost
     PASSWORD=passwordforxmppaccount
 <br>
-**Log in to the second XMPP account you created on your device, Im using Xabber for Android.**
+**Log in to the second XMPP account you created on your device, Im using Xabber for Android.**<br>
 <br>
 **To chat with this computer you would type:<br>**
     sudo axcall ax0 PIZERO-1<br>
