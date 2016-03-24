@@ -54,15 +54,15 @@ change virtualhost to your local IP address or hostname
 
 `sudo nano /etc/ax25/ax25d.conf`
 
-`# /etc/ax25/axports`
-`#`
-`# The format of this file is:`
-`#`
-`# name callsign speed paclen window description`
-`#`
-`ax0     ABCDEF          9600    254     1       LoRa`
-`#Replace ABCDEF with your 6 letter callsign`
 
+    # /etc/ax25/axports
+    #
+    # The format of this file is:
+    #
+    # name callsign speed paclen window description
+    #
+    ax0     ABCDEF          9600    254     1       LoRa
+    #replace ABCDEF with your 6 letter callsign
 
 
 **Edit ax25d.conf<br>**
