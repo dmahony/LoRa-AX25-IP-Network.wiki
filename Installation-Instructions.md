@@ -1,14 +1,14 @@
 How To Install LoRa-chat-device
 
 # Installing to Arduino<br>
-    `git clone https://github.com/flok99/arduino-kiss.git<br>`
+    `git clone https://github.com/flok99/arduino-kiss.git`
 or download the .zip from github and extract<br>
 (make sure you have the radiohead packet library installed!)
 <br>
 
 # Installing to computer<br>
 Install the ax25 network suport:<br>
-    `sudo apt-get install libax25 ax25-apps ax25-tools<br>`
+    `sudo apt-get install libax25 ax25-apps ax25-tools`
 **create script (taken from http://www.qbjnet.com/packet.html and edited):**<br>
     `sudo nano kiss.sh`
 
