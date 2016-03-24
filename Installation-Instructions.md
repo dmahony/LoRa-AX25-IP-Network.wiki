@@ -1,0 +1,71 @@
+How To Install LoRa-chat-device
+
+create script (taken from http://www.qbjnet.com/packet.html and edited):
+    sudo nano kiss.sh
+
+#=====================================================================
+#!/bin/sh
+# start ax25 on com1 using port defined in /etc/ax25/axports
+#/usr/sbin/kissattach -m 512 /dev/ttyS0 ax0 44.94.248.62
+/usr/sbin/kissattach -m 254 /dev/ttyUSB0 ax0 
+sleep 1
+# Set TNC Parameters txd, persist, slottime, txtail
+#/usr/sbin/kissparms -p ax0 -t 300 -r 128 -s 100 -l 30
+#sleep 1
+# route to the 145.05 gateway
+#/sbin/route add -host 44.94.11.8 dev ax0
+# route to the rest of the netrom IP capable nodes
+#/sbin/route add -net 44.94.11.0 netmask 255.255.255.0 gw 44.94.11.8 dev ax0
+# default route (do you REALLY want to do this) :)
+# /sbin/route add default 44.94.11.8
+sleep 1
+# listen for various incoming connects like PMS, node, etc.
+# (MUST first be configured in /etc/ax25/ax25d.conf)
+/usr/sbin/ax25d
+sleep 1
+# listen for stations heard
+/usr/sbin/mheardd
+#end of script
+#==================================================================
+
+make kiss.sh executable:
+    sudo chmod a+x kiss.sh
+
+Install Prosody XMPP server
+    sudo apt-get install prosody
+edit prosody config:
+    sudo nano /etc/prosody/prosody.cfg.lua
+change virtualhost to your local IP address or hostname
+
+Add Prosody users, 1 for you and 1 for the ax25 bridge:
+    sudo prosodyctl adduser xmppuser@xmpphost
+    sudo prosodyctl adduser user@xmpphost
+
+
+Edit ax25d.conf
+    sudo nano /etc/ax25/ax25d.conf
+
+[PIZERO-1 VIA ax0]
+NOCALL   * * * * * *  L
+default  * * * * * *  - root  /usr/local/bin/ax25xmpp.py /usr/local/bin/ax25xmpp.py /etc/ax25/ax25xmpp.conf test@pi2b %d %S %R
+#replace PIZERO with your 6 letter callsign
+
+install python-xmpp
+    sudo apt-get install python-xmpp
+
+install ax25xmpp:
+    git clone https://github.com/jgoerzen/ax25xmpp.git
+    cd ax25xmpp
+    sudo mv ax25xmpp.py /usr/local/bin/
+
+
+create /etc/ax25/ax25xmpp.conf
+    sudo nano /etc/ax25/ax25xmpp.conf
+
+JID=xmppuser@xmpphost
+PASSWORD=passwordforxmppaccount
+
+Log in to the second XMPP account you created on your device, Im using Xabber for Android.
+
+To chat with this computer you would type:
+    sudo axcall ax0 PIZERO-1
