@@ -32,14 +32,14 @@ make kiss.sh executable:
     sudo chmod a+x kiss.sh
 
 Install Prosody XMPP server
-    sudo apt-get install prosody
-edit prosody config:
-    sudo nano /etc/prosody/prosody.cfg.lua
+    sudo apt-get install prosody<br>
+edit prosody config:<br>
+    sudo nano /etc/prosody/prosody.cfg.lua<br>
 change virtualhost to your local IP address or hostname
 
-Add Prosody users, 1 for you and 1 for the ax25 bridge:
-    sudo prosodyctl adduser xmppuser@xmpphost
-    sudo prosodyctl adduser user@xmpphost
+Add Prosody users, 1 for you and 1 for the ax25 bridge:<br>
+    sudo prosodyctl adduser xmppuser@xmpphost<br>
+    sudo prosodyctl adduser user@xmpphost<br>
 
 
 Edit ax25d.conf<br>
