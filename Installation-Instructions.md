@@ -47,11 +47,11 @@ Edit ax25d.conf<br>
 
     [PIZERO-1 VIA ax0]
     NOCALL   * * * * * *  L
-    default  * * * * * *  - root  /usr/local/bin/ax25xmpp.py /usr/local/bin/ax25xmpp.py /etc/ax25/ax25xmpp.conf     test@pi2b %d %S %R
+    default  * * * * * *  - root  /usr/local/bin/ax25xmpp.py /usr/local/bin/ax25xmpp.py /etc/ax25/ax25xmpp.conf     user@xmpphost %d %S %R
     #replace PIZERO with your 6 letter callsign
-
-install python-xmpp
-    sudo apt-get install python-xmpp
+    #replace user@xmpphost with the xmpp account you want to chat with 
+install python-xmpp<br>
+    sudo apt-get install python-xmpp<br>
 
 install ax25xmpp:<br>
     git clone https://github.com/jgoerzen/ax25xmpp.git<br>
@@ -61,7 +61,7 @@ install ax25xmpp:<br>
 
 create /etc/ax25/ax25xmpp.conf<br>
     sudo nano /etc/ax25/ax25xmpp.conf<br>
-<br>
+<br>enter the xmpp account you want to use for your ax25xmpp bridge<br>
     JID=xmppuser@xmpphost
     PASSWORD=passwordforxmppaccount
 <br>
