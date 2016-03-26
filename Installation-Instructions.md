@@ -52,7 +52,7 @@ change virtualhost to your local IP address or hostname
 
 **Edit /etc/ax25/axports<br>**
 
-`sudo nano /etc/ax25/ax25d.conf`
+`sudo nano /etc/ax25/axports`
 
 
     # /etc/ax25/axports
