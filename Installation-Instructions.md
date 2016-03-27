@@ -5,6 +5,7 @@ How To Install LoRa-chat-device
 or download the .zip from github and extract<br>
 (make sure you have the radiohead packet library installed!)
 <br>
+Open the project in the Arduino software and upload to your device.
 
 # Installing to computer<br>
 Install the ax25 network suport:<br>
