@@ -53,7 +53,18 @@ Now do the same on your second device but with a different 6 letter callsign and
 
 Now you can ping or communicate over tcp/ip!
 
-`ping 10.0.0.2`
+`pi@lorachatC:~ $ ping 10.0.0.2`<br>
+`PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.`<br>
+`64 bytes from 10.0.0.2: icmp_seq=1 ttl=64 time=585 ms`<br>
+`64 bytes from 10.0.0.2: icmp_seq=2 ttl=64 time=585 ms`<br>
+`64 bytes from 10.0.0.2: icmp_seq=3 ttl=64 time=585 ms`<br>
+`64 bytes from 10.0.0.2: icmp_seq=4 ttl=64 time=585 ms`<br>
+`64 bytes from 10.0.0.2: icmp_seq=5 ttl=64 time=585 ms`<br>
+`^C`<br>
+`--- 10.0.0.2 ping statistics ---`<br>
+`6 packets transmitted, 5 received, 16% packet loss, time 5005ms`<br>
+`rtt min/avg/max/mdev = 585.622/585.652/585.724/0.839 ms`<br>
+<br>
 
 # Feel free to edit or contact me if you spot any mistakes!<br>
 danielwmahony@gmail.com
