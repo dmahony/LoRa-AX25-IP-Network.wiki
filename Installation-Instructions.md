@@ -28,12 +28,12 @@ Create a kiss.sh script file:
 `/usr/sbin/mheardd`<br>
 `#end of script`<br>
 
-make kiss.sh executable:
+make kiss.sh executable:<br>
 `sudo chmod a+x kiss.sh`
 
 Edit /etc/ax25/axports:
 
-`sudo nano /etc/ax25/axports`
+`sudo nano /etc/ax25/axports`<br>
 
 `# /etc/ax25/axports`<br>
 `#`<br>
