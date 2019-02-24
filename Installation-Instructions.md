@@ -8,10 +8,9 @@ or download the .zip from github and extract<br>
 Open the project in the Arduino software and upload to your device.
 
 # Installing to computer<br>
-Install the ax25 network suport:
-sudo apt-get install libax25 ax25-apps ax25-tools create script
+Install the ax25 network suport:<br>
+`sudo apt-get install libax25 ax25-apps ax25-tools ax25-node`<br>
 
-+++++++++++++++++++++
 
 Create a kiss.sh script file:
 `sudo nano kiss.sh`
