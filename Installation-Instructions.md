@@ -16,17 +16,17 @@ sudo apt-get install libax25 ax25-apps ax25-tools create script
 Create a kiss.sh script file:
 `sudo nano kiss.sh`
 
-`#!/bin/sh`
-`# start ax25 on com1 using port defined in /etc/ax25/axports`
-`/usr/sbin/kissattach -m 254 /dev/ttyUSB0 ax0 10.0.0.1`
-`sleep 1`
-`# listen for various incoming connects like PMS, node, etc.`
-`# (MUST first be configured in /etc/ax25/ax25d.conf)`
-`/usr/sbin/ax25d`
-`sleep 1`
-`# listen for stations heard`
-`/usr/sbin/mheardd`
-`#end of script`
+`#!/bin/sh`<br>
+`# start ax25 on com1 using port defined in /etc/ax25/axports`<br>
+`/usr/sbin/kissattach -m 254 /dev/ttyUSB0 ax0 10.0.0.1`<br>
+`sleep 1`<br>
+`# listen for various incoming connects like PMS, node, etc.`<br>
+`# (MUST first be configured in /etc/ax25/ax25d.conf)`<br>
+`/usr/sbin/ax25d`<br>
+`sleep 1`<br>
+`# listen for stations heard`<br>
+`/usr/sbin/mheardd`<br>
+`#end of script`<br>
 
 make kiss.sh executable:
 `sudo chmod a+x kiss.sh`
@@ -35,14 +35,14 @@ Edit /etc/ax25/axports:
 
 `sudo nano /etc/ax25/axports`
 
-`# /etc/ax25/axports`
-`#`
-`# The format of this file is:`
-`#`
-`# name callsign speed paclen window description`
-`#`
-`ax0     ABCDEF          9600    254     1       LoRa`
-`#replace ABCDEF with your 6 letter callsign`
+`# /etc/ax25/axports`<br>
+`#`<br>
+`# The format of this file is:`<br>
+`#`<br>
+`# name callsign speed paclen window description`<br>
+`#`<br>
+`ax0     ABCDEF          9600    254     1       LoRa`<br>
+`#replace ABCDEF with your 6 letter callsign`<br>
 
 run the kiss.sh script with sudo
 
