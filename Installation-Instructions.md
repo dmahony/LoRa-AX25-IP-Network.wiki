@@ -1,23 +1,29 @@
-How To Install LoRa-chat-device
+# How To Install LoRa-AX25-IP-Network
 
-# Installing to Arduino
-`    git clone https://github.com/flok99/arduino-kiss.git`
-or download the .zip from github and extract<br>
-(make sure you have the radiohead packet library installed!)
-<br>
-Open the project in the Arduino software and upload to your device.
+There are 2 different ways to use this:<br>
 
-# Installing to computer<br>
+First is an E32 module connected to the UART pins of an ESP32 or ESP8266.<br>
+
+The ESP32/ESP8266 sends the UART data over wifi or bluetooth and the user connects to it using Socat.<br>
+
+Or you can connect the E32 module directly to the Computer using a UART port (either GPIO pins or a USB to UART adapter. If you use a USB to UART adapter make sure it can supply enough current to the radio.<br>
+
+ 
+## Instructions for E32 Module + ESP32<br>
+TBD
+ 
+## Instructions for E32 Module + Raspberry Pi Zero W<br>
+
 Install the ax25 network suport:<br>
 `sudo apt-get install libax25 ax25-apps ax25-tools ax25-node`<br>
+(if your package manager can't find ax25-node try uronode)
 
-
-Create a kiss.sh script file:
-`sudo nano kiss.sh`
+Create a kiss.sh script file:<br>
+`sudo nano kiss.sh`<br>
 
 `#!/bin/sh`<br>
-`# start ax25 on com1 using port defined in /etc/ax25/axports`<br>
-`/usr/sbin/kissattach -m 254 /dev/ttyUSB0 ax0 10.0.0.1`<br>
+`# start ax25 on ttyS0 using port defined in /etc/ax25/axports`<br>
+`/usr/sbin/kissattach -m 254 /dev/ttyS0 ax0 10.0.0.1`<br>
 `sleep 1`<br>
 `# listen for various incoming connects like PMS, node, etc.`<br>
 `# (MUST first be configured in /etc/ax25/ax25d.conf)`<br>
@@ -28,9 +34,9 @@ Create a kiss.sh script file:
 `#end of script`<br>
 
 make kiss.sh executable:<br>
-`sudo chmod a+x kiss.sh`
+`sudo chmod a+x kiss.sh`<br>
 
-Edit /etc/ax25/axports:
+Edit /etc/ax25/axports:<br>
 
 `sudo nano /etc/ax25/axports`<br>
 
@@ -39,19 +45,18 @@ Edit /etc/ax25/axports:
 `# The format of this file is:`<br>
 `#`<br>
 `# name callsign speed paclen window description`<br>
-`#`<br>
-`ax0     ABCDEF          9600    254     1       LoRa`<br>
+`#ax0 ABCDEF 9600 254 1 LoRa<br>`<br>
 `#replace ABCDEF with your 6 letter callsign`<br>
 
-run the kiss.sh script with sudo
+run the kiss.sh script with sudo<br>
 
-`sudo ./kiss.sh`
-
-
-Now do the same on your second device but with a different 6 letter callsign and ip address
+`sudo ./kiss.sh`<br>
 
 
-Now you can ping or communicate over tcp/ip!
+Now do the same on your second device but with a different 6 letter callsign and ip address<br>
+
+
+Now you can ping or communicate over tcp/ip!<br>
 
 `pi@lorachatC:~ $ ping 10.0.0.2`<br>
 `PING 10.0.0.2 (10.0.0.2) 56(84) bytes of data.`<br>
@@ -67,4 +72,4 @@ Now you can ping or communicate over tcp/ip!
 <br>
 
 # Feel free to edit or contact me if you spot any mistakes!<br>
-danielwmahony@gmail.com
+danielwmahony@gmail.com<br>
