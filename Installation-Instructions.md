@@ -71,5 +71,20 @@ Now you can ping or communicate over tcp/ip!<br>
 `rtt min/avg/max/mdev = 585.622/585.652/585.724/0.839 ms`<br>
 <br>
 
+## Instructions for Encrypted Weechat<br>
+Open a Weechat Session<br>
+`weechat`<br>
+Install Crypt plugin<br>
+`/script install crypt.py`<br>
+Instruct Crypt to load when Weechat starts<br>
+`/script autoload crypt.py`<br>
+Add encryption to status bar<br>
+`/set weechat.bar.status.items "[time],[buffer_count],[buffer_plugin],buffer_number+:+buffer_name+{buffer_nicklist_count}+buffer_filter,encryption,[lag],[hotlist],completion,scroll"`<br>
+Quit Weechat<br>
+`/quit`<br>
+cd to weechat directory in home folder<br>
+`cd .weechat`<br>
+Generate OpenSSL key (#crypt is the name your encrypted room)<br>
+`openssl genrsa -out cryptkey.#crypt 4096`<br><br>
 # Feel free to edit or contact me if you spot any mistakes!<br>
 danielwmahony@gmail.com<br>
