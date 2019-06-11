@@ -45,7 +45,7 @@ Edit /etc/ax25/axports:<br>
 `# The format of this file is:`<br>
 `#`<br>
 `# name callsign speed paclen window description`<br>
-`#ax0 ABCDEF 9600 254 1 LoRa<br>`<br>
+`ax0 ABCDEF 9600 254 1 LoRa<br>`<br>
 `#replace ABCDEF with your 6 letter callsign`<br>
 
 run the kiss.sh script with sudo<br>
