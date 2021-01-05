@@ -40,15 +40,15 @@ Select 'OpenPort'
 
 Select the following options;
 
-UartRate 19200
-Parity 8N1
-AirRate 4800
-Power 20dBm
-FEC Enable
-Fixed Mode Disable
-WOR timing 250ms
-IO mode PushPull (I recall this one being important to get the radios working)
-
+UartRate 19200<br>
+Parity 8N1<br>
+AirRate 4800<br>
+Power 20dBm<br>
+FEC Enable<br>
+Fixed Mode Disable<br>
+WOR timing 250ms<br>
+IO mode PushPull (I recall this one being important to get the radios working)<br>
+<br>
 Then when done click 'SetParam'
 
 click 'ClosePort'
