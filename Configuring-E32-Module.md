@@ -58,17 +58,47 @@ click 'OpenPort'
 click 'GetParam'
 
 make sure the settings you selected show up
-
+<br>
+<br>
 
 
 connecting E32 Module to Pi
-
-E32         Pi
-==========
-GND      GND
-VCC        3v
-AUX       GND
-TXD        RXD
-RXD        TXD
-M1         GND
-M0         Not connected
+<br>
+<table class="tg">
+<thead>
+  <tr>
+    <th class="tg-0lax"><span style="font-weight:bold">E32</span></th>
+    <th class="tg-0lax"><span style="font-weight:bold">Pi</span></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td class="tg-0lax">GND</td>
+    <td class="tg-0lax">GND</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">VCC</td>
+    <td class="tg-0lax">3V</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">AUX</td>
+    <td class="tg-0lax">GND</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">TXD</td>
+    <td class="tg-0lax">RXD</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">RXD</td>
+    <td class="tg-0lax">TXD</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">M1</td>
+    <td class="tg-0lax">GND</td>
+  </tr>
+  <tr>
+    <td class="tg-0lax">M0</td>
+    <td class="tg-0lax">Not connected</td>
+  </tr>
+</tbody>
+</table>
