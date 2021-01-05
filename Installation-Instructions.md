@@ -14,7 +14,7 @@ The ESP32/ESP8266 sends the UART data over wifi or bluetooth and the user connec
 ## Instructions for E32 Module + ESP32<br>
 TBD
  
-## Instructions for E32 Module + Raspberry Pi Zero W<br>
+## Instructions for E32 Module + Raspberry Pi<br>
 
 Install the ax25 network suport:<br>
 `sudo apt-get install libax25 ax25-apps ax25-tools ax25-node`<br>
