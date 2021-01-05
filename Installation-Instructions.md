@@ -2,11 +2,13 @@
 
 There are 2 different ways to use this:<br>
 
-First is an E32 module connected to the UART pins of an ESP32 or ESP8266.<br>
+You can connect the E32 module directly to the Computer using a UART port (either GPIO pins or a USB to UART adapter. If you use a USB to UART adapter make sure you can supply enough current to the radio.<br>
 
-The ESP32/ESP8266 sends the UART data over wifi or bluetooth and the user connects to it using Socat.<br>
+Another method is an E32 module connected to the UART pins of an ESP32 or ESP8266.<br>
 
-Or you can connect the E32 module directly to the Computer using a UART port (either GPIO pins or a USB to UART adapter. If you use a USB to UART adapter make sure it can supply enough current to the radio.<br>
+The ESP32/ESP8266 sends the UART data over wifi or bluetooth and the user connects to it using [Socat.](https://linux.die.net/man/1/socat)<br>
+
+
 
  
 ## Instructions for E32 Module + ESP32<br>
