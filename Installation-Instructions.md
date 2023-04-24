@@ -26,7 +26,7 @@ Create a kiss.sh script file:<br>
 
 `#!/bin/sh`<br>
 `# start ax25 on ttyS0 using port defined in /etc/ax25/axports`<br>
-`/usr/sbin/kissattach -m 254 /dev/ttyS0 ax0 10.0.0.1`<br>
+`/usr/sbin/kissattach -m 254 /dev/ttyAMA0 ax0 10.10.10.1`<br>
 `sleep 1`<br>
 `# listen for various incoming connects like PMS, node, etc.`<br>
 `# (MUST first be configured in /etc/ax25/ax25d.conf)`<br>
@@ -48,7 +48,7 @@ Edit /etc/ax25/axports:<br>
 `# The format of this file is:`<br>
 `#`<br>
 `# name callsign speed paclen window description`<br>
-`ax0 ABCDEF 9600 254 1 LoRa<br>`<br>
+`ax0 ABCDEF 11200 254 1 LoRa<br>`<br>
 `#replace ABCDEF with your 6 letter callsign`<br>
 
 run the kiss.sh script with sudo<br>
