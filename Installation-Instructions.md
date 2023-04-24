@@ -17,7 +17,7 @@ TBD
 ## Instructions for E32 Module + Raspberry Pi<br>
 
 Install the ax25 network suport:<br>
-`sudo apt-get install libax25 ax25-apps ax25-tools ax25-node`<br>
+`sudo apt-get install libax25 ax25-apps ax25-tools uronode`<br>
 (if your package manager can't find ax25-node try uronode)
 
 Create a kiss.sh script file:<br>
